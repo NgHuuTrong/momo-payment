@@ -371,3 +371,53 @@ Mục tiêu không phải là xây dựng một hệ thống payment production-
 6. Due date trùng nhau
 7. Scheduled payment: Mỗi schedule chỉ được thực thi tối đa một lần.
 8. Timezone: Sử dụng timezone mặc định của hệ thống, không hỗ trợ cấu hình timezone riêng.
+
+
+
+## 6. Cách sử dụng app
+
+## Requirements
+
+- JDK 17+
+- Maven 3.8+
+
+## Build
+
+Tại thư mục gốc của project, chạy:
+
+```bash
+mvn clean compile
+```
+## Run
+
+```bash
+java -cp target/classes com.billpayment.Main
+```
+
+Hoặc chạy `Main.main()` trực tiếp từ IDE (ví dụ IntelliJ IDEA).
+
+## How to Use
+
+Khi ứng dụng khởi động, sử dụng các lựa chọn trong menu:
+
+1. **Wallet**: xem số dư và nạp tiền vào ví.
+2. **Bill Management**: tạo, xem, tìm kiếm, cập nhật, hủy hoặc xóa hóa đơn.
+3. **Payment**: thanh toán một hóa đơn, các hóa đơn được chọn hoặc tất cả hóa đơn đang chờ thanh toán.
+4. **Payment Schedule**: tạo, xem, hủy và chạy các lịch thanh toán đến hạn.
+5. **Transaction History**: xem lịch sử nạp tiền và thanh toán.
+0. **Exit**: thoát ứng dụng.
+
+### Notes
+
+- Hãy nạp tiền vào ví trước khi thanh toán hóa đơn.
+- Khi nhập ngày giờ, sử dụng định dạng `yyyy-MM-dd HH:mm`, ví dụ `2026-12-25 18:30`.
+- Lịch thanh toán không tự chạy nền. Chọn chức năng chạy lịch đến hạn trong menu **Payment Schedule** để thực thi.
+- Dữ liệu hiện được lưu trong bộ nhớ và sẽ mất khi ứng dụng kết thúc.
+
+## Run Tests
+
+Chạy toàn bộ unit tests:
+
+```bash
+mvn test
+```
