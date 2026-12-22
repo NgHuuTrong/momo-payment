@@ -1,0 +1,5 @@
+com\billpayment\service\PaymentScheduleServiceTest.class
+com\billpayment\service\PaymentServiceTest.class
+com\billpayment\service\BillServiceTest.class
+com\billpayment\service\WalletServiceTest.class
+com\billpayment\domain\model\WalletTest.class
